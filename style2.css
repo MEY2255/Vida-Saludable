@@ -1,0 +1,109 @@
+  
+        body {
+    /* Mantenemos las propiedades de tipografía y legibilidad */
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    margin: 0;
+    padding: 0; /* Quitamos el padding del body para que el degradado ocupe toda la pantalla */
+    
+    /* --- Estilos para el Degradado Animado --- */
+    background: linear-gradient(-45deg, #9ee0a1, #6cc77b, #257741, #4db6ac);
+    background-size: 400% 400%; /* Hacemos el degradado 4 veces más grande para que se mueva suavemente */
+    animation: gradientShift 10s ease infinite; /* Aplicamos la animación */
+}
+
+/* 1. Definición de la Animación */
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%; /* Estado inicial */
+    }
+    50% {
+        background-position: 100% 50%; /* Estado intermedio (se mueve hacia la derecha) */
+    }
+    100% {
+        background-position: 0% 50%; /* Vuelve al inicio para un ciclo infinito */
+    }
+}
+
+/* --- Aseguramos que el contenido se mantenga limpio y legible --- */
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    /* Fondo blanco sólido para que el texto destaque sobre el fondo animado */
+    background-color: rgba(255, 255, 255, 0.95); /* Blanco ligeramente transparente */
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Sombra un poco más marcada */
+    position: relative; /* Aseguramos que el contenedor esté sobre el fondo animado */
+}
+/* --- Encabezado Principal (Título) --- */
+h1 {
+    /* Color: Usamos un color de acento relacionado con la naturaleza/salud */
+    color: #00796b; /* Un verde azulado (teal) profesional y calmante */
+    font-size: 2.5em; /* Tamaño grande para el título */
+    text-align: center; /* Centramos el mensaje principal */
+    margin-top: 0;
+    margin-bottom: 25px;
+    letter-spacing: -0.5px; /* Ajuste sutil de espaciado */
+}
+
+/* --- Párrafos de Texto --- */
+p {
+    font-size: 1.1em; /* Un poco más grande para mejor lectura */
+    margin-bottom: 20px;
+    text-align: justify; /* Justificamos el texto para una estructura más formal */
+}
+
+/* --- Énfasis en frases clave (Si usaras <strong> o <b>) --- */
+strong, b {
+    color: #004d40; /* Un color más oscuro para el énfasis */
+    font-weight: 700;
+}
+
+/* --- Elementos para la sección de Inflamatorios (Para resaltar información importante) --- */
+/* Si usaras, por ejemplo, una clase <p class="alert"> para el párrafo de los inflamatorios */
+.alert {
+    background-color: #ffe0b2; /* Fondo de color durazno suave para advertencia/nota */
+    color: #e65100; /* Texto naranja oscuro */
+    padding: 15px;
+    border-left: 5px solid #ff9800; /* Borde izquierdo para destacar */
+    border-radius: 4px;
+    margin-top: 25px;
+}
+
+/* --- Estilo de la firma final/llamada a la acción --- */
+/* Si envolvieras las últimas líneas en un <footer> o <p class="call-to-action"> */
+.call-to-action {
+    font-style: italic;
+    text-align: center;
+    font-size: 1.2em;
+    padding-top: 15px;
+    border-top: 1px solid #e0f2f1; /* Separador sutil */
+    color: #00796b;
+    font-weight: 600;
+}
+
+/* --- Estilos para dispositivos móviles (Responsive Design Básico) --- */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+    h1 {
+        font-size: 2em;
+    }
+    .container {
+        margin: 20px auto;
+        padding: 20px;
+        box-shadow: none; /* Quitamos la sombra en móviles para optimizar */
+    }
+}
+  
+
+footer {
+    background-color: rgb(44, 110, 44);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9em;
+}

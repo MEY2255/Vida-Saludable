@@ -1,0 +1,191 @@
+/* Variables para colores verdes */
+:root {
+    --verde-principal: #4CAF50; /* Verde intenso para acentos */
+    --verde-claro: #E8F5E9;   /* Verde muy claro para fondos */
+    --verde-oscuro: #388E3C;  /* Verde oscuro para hover/texto */
+    --texto-oscuro: #333333;
+    --fondo-cuerpo: #FFFFFF;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--fondo-cuerpo);
+    color: var(--texto-oscuro);
+}
+
+header {
+    background-color: var(--verde-principal);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: var(--verde-oscuro);
+}
+
+/* Estilo para las secciones de contenido */
+.contenido {
+    padding: 40px 20px;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.bg-verde-claro {
+    background-color: var(--verde-claro);
+}
+
+/* Estilos de Botones */
+.btn-principal, .btn-secundario {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    margin: 10px 5px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+/* Botón Principal (Más destacado) */
+.btn-principal {
+    background-color: var(--verde-principal);
+    color: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn-principal:hover {
+    background-color: var(--verde-oscuro);
+    transform: translateY(-2px);
+}
+
+/* Botón Secundario (Menos destacado) */
+.btn-secundario {
+    background-color: transparent;
+    border: 2px solid var(--verde-principal);
+    color: var(--verde-principal);
+}
+
+.btn-secundario:hover {
+    background-color: var(--verde-principal);
+    color: white;
+}
+
+/* Estilos para las tarjetas de información */
+.tarjetas {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.tarjeta {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px;
+    width: 250px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+
+/* --- SECCIÓN HERO AJUSTADA (Para el fondo) --- */
+.hero {
+    background-color: var(--verde-claro); 
+    color: var(--texto-oscuro); 
+    padding: 50px 20px; 
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* --- CUADRÍCULA DE ENLACES DESTACADOS (Tarjetillas) --- */
+
+.destacados-grid {
+    display: grid;
+    /* Cuadrícula responsiva: 3 columnas si hay espacio, min 220px */
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); 
+    gap: 15px;
+    margin-top: 40px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.destacado-tarjeta {
+    background-color: rgba(255, 255, 255, 0.95);
+    color: var(--texto-oscuro);
+    padding: 25px;
+    border-radius: 12px;
+    text-decoration: none;
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Sombra suave */
+    border: 1px solid var(--verde-claro);
+    height: 100%; /* Asegura que todas las tarjetas tengan la misma altura */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.destacado-tarjeta h3 {
+    color: var(--verde-oscuro);
+    margin-top: 0;
+    font-size: 1.1em;
+}
+
+.destacado-tarjeta p {
+    font-size: 0.9em;
+    margin-bottom: 0;
+}
+
+.destacado-tarjeta:hover {
+    transform: translateY(-5px); /* Efecto de elevación */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    background-color: var(--verde-claro);
+}
+
+
+a{
+    text-decoration: none;
+}
+
+footer {
+    background-color: var(--verde-oscuro);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9em;
+}
+
+/* Nota: Para mostrar una imagen real, reemplaza el comentario [Image of...] 
+con la etiqueta <img>. Por ejemplo: 
+<img src="ruta/a/tu/imagen.jpg" alt="Persona haciendo ejercicio" style="max-width: 100%; height: auto; margin-top: 20px;">
+*/

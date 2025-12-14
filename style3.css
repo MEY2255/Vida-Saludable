@@ -1,0 +1,122 @@
+/* --- Integración de Fuente de Época --- */
+/* Se recomienda añadir 'Playfair Display' (para títulos) y 'Merriweather' (para cuerpo) en el <head> */
+
+body {
+    /* Fondo: Un color que simula la madera o un mantel oscuro (el libro está sobre algo) */
+    background-color: #25643a; 
+    font-family: 'Merriweather', serif; /* Cuerpo de texto clásico y legible */
+    color: #131212; /* Tinta marrón oscura */
+    line-height: 1.75;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center; /* Centrar el "libro" verticalmente */
+}
+
+/* --- Contenedor: La Página de Papel --- */
+.container {
+    max-width: 800px;
+    width: 90%;
+    margin: 50px auto;
+    padding: 40px 60px;
+    
+    /* Simula el papel viejo o pergamino */
+    background-color: #fcf6e9; 
+    border: 1px solid #c9b392; /* Borde suave */
+    
+    /* Sombra para dar volumen y simular el libro abierto */
+    box-shadow: 
+        0 15px 30px rgba(0, 0, 0, 0.4), /* Sombra principal */
+        -10px 0 10px -10px rgba(0, 0, 0, 0.2) inset, /* Sombra interior izquierda (pliegue) */
+        10px 0 10px -10px rgba(0, 0, 0, 0.2) inset; /* Sombra interior derecha */
+    
+    border-radius: 4px;
+    position: relative;
+}
+
+/* --- Títulos (Estilo de Caligrafía) --- */
+h1 {
+    font-family: 'Playfair Display', serif; /* Fuente elegante para el título */
+    font-size: 3.5em;
+    font-weight: 700;
+    text-align: center;
+    color: #8d6e63; /* Marrón más suave */
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #d7ccc8; /* Separador de línea fina */
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2em;
+    color: #6d4c41; /* Marrón oscuro */
+    margin-top: 40px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-size: 1.4em;
+    font-style: italic;
+    color: #43a047; /* Toque de verde oliva para ingredientes */
+    margin-top: 25px;
+}
+
+/* --- Contenido de las Recetas --- */
+
+/* Párrafo de Ingredientes (Simulando una lista escrita a mano) */
+p:has(br) { /* Aplica esto al párrafo que contiene los ingredientes y <br> */
+    font-size: 1.1em;
+    padding-left: 20px;
+    margin-left: 10px;
+    border-left: 3px dotted #bcaaa4; /* Borde punteado decorativo */
+}
+
+/* Instrucciones (Texto principal) */
+p:not(:has(br)) {
+    text-align: justify;
+    padding-bottom: 10px;
+}
+
+/* --- Imágenes (Fotos de Recetas Viejas) --- */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 25px auto;
+    /* Borde rústico que simula un marco o una foto pegada */
+    border: 5px solid #e0d8c0; 
+    padding: 3px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+    /* Inclinación sutil para que parezca pegada al azar */
+    transform: rotate(-1deg); 
+}
+
+/* --- Nota Especial / Consejos --- */
+strong {
+    display: block;
+    background-color: #fff9c4; /* Tono amarillo pálido para destacar una nota */
+    padding: 10px;
+    margin: 15px 0;
+    border: 1px dashed #d4c28c;
+    border-radius: 5px;
+    font-style: italic;
+    font-weight: 600;
+}
+
+/* --- Detalle de Costura (Opcional, muy avanzado) --- */
+/* Simula la costura del lomo del libro en el borde izquierdo */
+.container::before {
+    content: "|||||||||||||||||||||||||||||"; /* Caracteres que simulan costura */
+    position: absolute;
+    left: 5px; /* Ajustar posición */
+    top: 0;
+    color: #8d6e63;
+    font-size: 0.8em;
+    opacity: 0.5;
+    writing-mode: vertical-rl; /* Coloca el texto verticalmente */
+    transform: rotate(180deg);
+    height: 100%;
+    overflow: hidden;
+}
